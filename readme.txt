@@ -1,3 +1,3 @@
 Git is a distributed version control syste.
-Git is free software.
+Git is free software under the GPL.
 
